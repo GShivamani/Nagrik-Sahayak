@@ -1,2 +1,53 @@
-# Nagrik-Sahayak
-AI-powered GovTech platform that matches citizens to eligible government schemes, explains eligibility, simplifies applications, supports Hindi &amp; Telugu, and enhances accessibility.
+# Udhgam – AI Bureaucracy Assistant
+
+🌐 **Live Application:**  
+👉 https://coffeencode-udhgam-vercel.vercel.app/
+
+---
+
+Udhgam is a comprehensive AI-powered platform designed to simplify the navigation of government bureaucracy and schemes. It acts as a bridge between complex government procedures and citizens, offering multilingual support and eligibility checks to ensure users can easily access the benefits they are entitled to.
+
+## 🚀 Features
+
+- **Government Schemes Information**: Detailed repository of various government schemes.
+- **Eligibility Checker**: Interactive tools to help users determine their eligibility for specific schemes.
+- **Multilingual Support**: Content available in English, Hindi, and Telugu (and more) to cater to a diverse user base.
+- **User-Friendly Interface**: A modern, responsive web application built for ease of use.
+- **Document Assistance**: Helpers to guide users through necessary documentation.
+
+## 🛠️ Technology Stack
+
+### Frontend
+- **Framework**: [React](https://react.dev/) (v19)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Routing**: React Router DOM
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+
+### Backend
+- **Framework**: Python (Structure in place for API development)
+
+## 📦 Installation & Setup
+
+### Prerequisites
+- Node.js (v18 or higher recommended)
+- Python (v3.9 or higher recommended)
+
+### Running the Frontend
+
+1. Navigate to the frontend directory:
+   ```bash
+   cd frontend
+2. Install dependencies:
+   npm install
+3. Start the development server:
+   npm run dev
+
+🤝 Contributing
+
+Contributions are welcome. Feel free to submit a Pull Request.
+
+📄 License
+
+This project is open-source. Please see the LICENSE
+ file for more details.
